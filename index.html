@@ -344,6 +344,10 @@ function startFirework(button, targetPage) {
 
     document.body.appendChild(rocket);
 
+    setTimeout(function () {
+        rocket.remove();
+    }, 2000);
+
 
     /* =========================
        FEUERWERK NACH 2 SEKUNDEN
@@ -460,6 +464,12 @@ function startFirework(button, targetPage) {
     }, 3000);
 
 }
+
+window.addEventListener("pageshow", function () {
+    document.querySelectorAll(".HoffmannButton").forEach(function (button) {
+        button.dataset.clicked = "false";
+    });
+});
 
 </script>
 
