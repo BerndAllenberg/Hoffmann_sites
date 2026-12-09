@@ -72,7 +72,7 @@ html, body {
     font-size: 4cqw;
     font-weight: normal;
     margin-top: 0px;
-    color: var(--farbe-dunkelgrue)
+    color: var(--color-dark);
 }
 #Hintergrundbild_landscape {
     position: fixed;
@@ -112,7 +112,7 @@ html, body {
     margin-left: 0px;
     box-sizing: border-box;
     padding-right: 32vw;
-    padding-bottom: 80px
+    padding-bottom: 80px;
 
 }
 
@@ -136,7 +136,7 @@ html, body {
 .Tile {
     width: 18%;
     background-color: var(--color-primary);
-    border: 2px black;
+    border: 2px solid black;
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
     cursor: pointer;
     padding: 5px;
@@ -171,7 +171,7 @@ html, body {
     
     /* Container selbst NICHT scrollen */
     overflow: hidden;
-    display: none
+    display: none;
 }
 #Hof_icon {
     width: auto;
@@ -214,7 +214,7 @@ html, body {
     margin-right: 5px;
     border: 1px solid #050505;
     padding: 5px;
-    background-color: var(Menue_Icon);
+    background-color: var(--color-primary);
 }
 #Menue_Icon hr {
     border: none;
@@ -245,7 +245,7 @@ html, body {
    Responsive Darstellung für Smartphones
    ========================================= */
 
-@media (max-width: 600px) or (max-height: 600px) {
+@media (max-width: 600px), (max-height: 600px) {
 
     body {
         background-size: cover;
@@ -287,7 +287,7 @@ html, body {
     #Menue_Icon {
         margin-right: 5px;
         padding: 3px;
-        display: none
+        display: none;
     }
 
     #Menue_Icon hr {

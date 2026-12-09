@@ -13,7 +13,7 @@
 <title>Vorschläge Web-Seite Hoffmann</title>
 
 <style>
-    {
+    * {
         box-sizing: border-box;
     }
 
@@ -282,8 +282,9 @@
 <div id="ButtonContainer">
 
     <!-- Immobilienverwaltung -->
-    <div class="HoffmannButton"
-         onclick="startFirework(this, 'ger.html')">
+    <a class="HoffmannButton"
+       href="ger.html"
+       onclick="startFirework(this, 'ger.html'); return false;">
 
         <img src="Hoffmann Icon.jpg"
              alt="Hoffmann Immobilienverwaltung">
@@ -292,12 +293,12 @@
             Immobilienverwaltung Hoffmann
         </div>
 
-    </div>
-
+    </a>
 
     <!-- Elektro-Hoffmann -->
-    <div class="HoffmannButton"
-         onclick="startFirework(this, 'chr.html')">
+    <a class="HoffmannButton"
+       href="chr.html"
+       onclick="startFirework(this, 'chr.html'); return false;">
 
         <img src="Icon_Chr_Hoffmann.jpg"
              alt="Elektro-Hoffmann">
@@ -306,7 +307,7 @@
             Elektro-Hoffmann
         </div>
 
-    </div>
+    </a>
 
 </div>
 
@@ -459,19 +460,6 @@ function startFirework(button, targetPage) {
     }, 3000);
 
 }
-setTimeout(function () {
-
-    const explosion = document.createElement("div");
-
-    explosion.className = "explosion";
-
-    explosion.style.left = x + "px";
-    explosion.style.top =
-        (y - window.innerHeight * 0.30) + "px";
-
-    document.body.appendChild(explosion);
-
-}, 2000);
 
 </script>
 
